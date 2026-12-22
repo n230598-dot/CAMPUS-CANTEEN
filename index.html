@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RGUKT Campus Canteen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">RGUKT CAMPUS</p>
+      <h1>Campus Canteen</h1>
+      <p>Fresh food. Happy students. Easy ordering.</p>
+      <a class="hero-button" href="#menu">Explore Food Menu</a>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#variables">Variables &amp; Scope</a>
+    <a href="#functions">Functions</a>
+    <a href="#events">Events</a>
+    <a href="#triggers">Event Triggers</a>
+    <a href="#popups">Popup Boxes</a>
+    <a href="#menu">Food Menu &amp; Cart</a>
+  </nav>
+
+  <main>
+    <section class="intro section-card">
+      <p class="eyebrow">WELCOME</p>
+      <h2>Your campus food corner</h2>
+      <p>Choose your favourite food, add it to your cart and place your order. Enjoy freshly prepared food, simple ordering and quick service at your campus canteen.</p>
+    </section>
+
+    <section id="variables" class="section-card">
+      
+      <h2>JavaScript Variables and Scope</h2>
+      <p>Variables are named containers used to store and manipulate data. JavaScript provides <code>var</code>, <code>let</code> and <code>const</code>.</p>
+      <div class="concept-grid">
+        <article class="concept"><h3>var</h3><p>Function-scoped or globally scoped. It can be reassigned and redeclared.</p></article>
+        <article class="concept"><h3>let</h3><p>Block-scoped. It can be reassigned but cannot be redeclared in the same scope.</p></article>
+        <article class="concept"><h3>const</h3><p>Block-scoped. Its binding cannot be reassigned.</p></article>
+      </div>
+      <p><strong>Scope examples:</strong> Global scope, function scope, block scope and lexical scope.</p>
+      <button type="button" id="scopeBtn">Explore Variable Scope</button>
+      <p class="result" id="scopeResult">Click the button to see the variable and scope examples.</p>
+    </section>
+
+    <section id="functions" class="section-card">
+      
+      <h2>JavaScript Functions</h2>
+      <p>A function is a reusable block of code designed to perform a particular task. Functions execute when they are called.</p>
+      <div class="concept-grid">
+        <article class="concept"><h3>Function Declaration</h3><p>A named function created using the function keyword.</p></article>
+        <article class="concept"><h3>Function Expression</h3><p>A function assigned to a variable.</p></article>
+        <article class="concept"><h3>Arrow Function</h3><p>A shorter function expression using the =&gt; syntax.</p></article>
+        <article class="concept"><h3>Anonymous Function</h3><p>A function without a name, often used as a callback.</p></article>
+        <article class="concept"><h3>IIFE</h3><p>A function that executes immediately after it is defined.</p></article>
+      </div>
+      <div class="button-row">
+        <button type="button" id="declarationBtn">Function Declaration</button>
+        <button type="button" id="expressionBtn">Function Expression</button>
+        <button type="button" id="arrowBtn">Arrow Function</button>
+        <button type="button" id="anonymousBtn">Anonymous Function</button>
+        <button type="button" id="iifeBtn">Run IIFE</button>
+      </div>
+      <p class="result" id="functionResult">Click any button to execute the function example.</p>
+    </section>
+
+    <section id="events" class="section-card">
+      
+      <h2>JavaScript Events</h2>
+      <p>Events are actions detected by the browser, such as mouse clicks, keyboard input and form submission.</p>
+      <div class="concept-grid">
+        <article class="concept"><h3>Mouse Events</h3><p>click, dblclick, mouseover, mouseout, mousedown and mouseup.</p></article>
+        <article class="concept"><h3>Keyboard Events</h3><p>keydown and keyup detect keyboard actions.</p></article>
+        <article class="concept"><h3>Form Events</h3><p>submit, input, change, focus and blur.</p></article>
+        <article class="concept"><h3>Window Events</h3><p>load, DOMContentLoaded, resize and scroll.</p></article>
+      </div>
+      <div class="event-demo" id="mouseBox">
+        <strong>Interactive area</strong>
+        <p>Move your mouse here, click or double-click this area.</p>
+      </div>
+      <label for="keyInput">Type something to test input and keyboard events</label>
+      <input type="text" id="keyInput" placeholder="Type here">
+      <p class="result" id="eventResult">Mouse and keyboard event results appear here.</p>
+      <button type="button" id="formTestBtn">Test Form Event</button>
+    </section>
+
+    <section id="triggers" class="section-card">
+      
+      <h2>JavaScript Event Triggers and Handling</h2>
+      <p>Event handling connects a JavaScript function with an event. Examples include inline handling, DOM event properties, addEventListener() and removeEventListener().</p>
+      <div class="button-row">
+        <button type="button" onclick="inlineMessage()">Inline Event</button>
+        <button type="button" id="domBtn">DOM Event Property</button>
+        <button type="button" id="triggerBtn">Trigger Event</button>
+        <button type="button" id="autoAddBtn">Auto Add to Cart</button>
+        <button type="button" id="removeListenerBtn">Remove Event Listener</button>
+        <button type="button" id="customEventBtn">Generate Custom Event</button>
+      </div>
+      <p class="result" id="triggerResult">Choose a button to explore the interaction.</p>
+      <p class="small-note">The Auto Add button programmatically clicks the first food item's Add to Cart button.</p>
+    </section>
+
+    <section id="popups" class="section-card">
+      
+      <h2>JavaScript Popup Boxes</h2>
+      <p>Popup boxes display messages, ask for confirmation or collect simple input.</p>
+      <div class="concept-grid">
+        <article class="concept"><h3>alert()</h3><p>Displays a message with an OK button.</p></article>
+        <article class="concept"><h3>confirm()</h3><p>Displays OK and Cancel buttons and returns true or false.</p></article>
+        <article class="concept"><h3>prompt()</h3><p>Requests input from the user and returns the entered text.</p></article>
+      </div>
+      <div class="button-row">
+        <button type="button" id="alertBtn">Alert Box</button>
+        <button type="button" id="confirmBtn">Confirm Order</button>
+        <button type="button" id="promptBtn">Enter Customer Name</button>
+      </div>
+      <p class="result" id="popupResult">Popup box results appear here.</p>
+    </section>
+
+    <section id="menu" class="section-card">
+      
+      <h2>Food Menu &amp; Shopping Cart</h2>
+      <p>Select food items and adjust their quantities. GST is 5%. A 10% discount is applied when the subtotal is ₹300 or more.</p>
+      <input type="search" id="foodSearch" placeholder="Search food items...">
+      <div class="menu-layout">
+        <div>
+          <h3>Today's Menu</h3>
+          <div class="food-grid" id="foodList">
+            <article class="food-card" data-name="Veg Fried Rice">
+              <img class="food-image" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_240%2Ch_240/FOOD_CATALOG/IMAGES/CMS/2026/2/8/80a189ff-4e22-4eef-87c3-f72166f2b459_685f0a48-5651-4374-bad5-fbdac86d7f71.png" alt="Veg fried rice" loading="lazy"><h3>Veg Fried Rice</h3><p>₹80</p>
+              <button type="button" class="add-button" data-name="Veg Fried Rice" data-price="80">Add to Cart</button>
+            </article>
+            <article class="food-card" data-name="Chicken Biryani">
+              <img class="food-image" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2026/1/8/748ae481-646f-45b4-808e-f5deef169b68_663e29f7-23e3-4231-8e9a-dff625040745.jpg" alt="Chicken biryani" loading="lazy"><h3>Chicken Biryani</h3><p>₹150</p>
+              <button type="button" class="add-button" data-name="Chicken Biryani" data-price="150">Add to Cart</button>
+            </article>
+            <article class="food-card" data-name="Masala Dosa">
+              <img class="food-image" src="https://jaiindiankitchen.com/media/products/masala-dosa-jai-indian-kitchen.jpeg" alt="Masala dosa with chutneys" loading="lazy"><h3>Masala Dosa</h3><p>₹60</p>
+              <button type="button" class="add-button" data-name="Masala Dosa" data-price="60">Add to Cart</button>
+            </article>
+            <article class="food-card" data-name="Sandwich">
+              <img class="food-image" src="https://wallpaperaccess.com/full/1727391.jpg" alt="Fresh sandwich" loading="lazy"><h3>Sandwich</h3><p>₹50</p>
+              <button type="button" class="add-button" data-name="Sandwich" data-price="50">Add to Cart</button>
+            </article>
+            <article class="food-card" data-name="Fresh Juice">
+              <img class="food-image" src="https://www.naturesgardencrafts.com/cdn/shop/files/26244-fresh-squeezed-orange-fragrance-oil-thumbnail.jpg?v=1773496821" alt="Fresh orange juice" loading="lazy"><h3>Fresh Juice</h3><p>₹40</p>
+              <button type="button" class="add-button" data-name="Fresh Juice" data-price="40">Add to Cart</button>
+            </article>
+          </div>
+        </div>
+        <aside class="cart">
+          <h3>🛒 Your Cart</h3>
+          <div id="cartItems"><p class="empty-cart">Your cart is empty.</p></div>
+          <div class="bill-line"><span>Subtotal</span><strong id="subtotal">₹0.00</strong></div>
+          <div class="bill-line"><span>Discount</span><strong id="discount">₹0.00</strong></div>
+          <div class="bill-line"><span>GST (5%)</span><strong id="gst">₹0.00</strong></div>
+          <div class="bill-line grand-total"><span>Final Total</span><strong id="grandTotal">₹0.00</strong></div>
+          <button type="button" id="placeOrderBtn" class="order-button">Place Order</button>
+          <p class="small-note" id="orderMessage">Your final bill will appear here.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>RGUKT Campus Canteen</h2>
+    <p>Fresh Food • Quick Service • Easy Ordering</p>
+    <a href="#home">Back to Top ↑</a>
+  </footer>
+</body>
+</html>
